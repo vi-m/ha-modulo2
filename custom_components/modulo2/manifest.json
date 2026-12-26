@@ -1,0 +1,9 @@
+{
+  "domain": "modulo2",
+  "name": "Modulo 2 (Prêt à Pousser)",
+  "version": "1.0.0",
+  "dependencies": ["bluetooth"],
+  "codeowners": [],
+  "requirements": [],
+  "iot_class": "local_polling"
+}
